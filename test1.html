@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Розрахунок вартості доставки</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    .result {
+        font-weight: bold;
+        color: #2c3e50;
+        margin-top: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<h3>Розрахунок вартості доставки посилки</h3>
+
+<p>Базова вартість доставки: <strong>40 грн</strong></p>
+<p>Ціна за 1 кг: <strong>15 грн</strong></p>
+
+<p class="result" id="total"></p>
+
+<script>
+    const basePrice = 40;     // Базова оплата
+    const weight = prompt("Вага посилки у кг: ");         // Вага посилки у кг
+    let pricePerKg = 15;    // Ціна за 1 кг
+
+    let total = basePrice + weight * pricePerKg;
+
+    alert("Вартість доставки: " + total + " грн");
+    document.getElementById("total").textContent =
+        "Вартість доставки: " + total + " грн";
+</script>
+
+</body>
+</html>
